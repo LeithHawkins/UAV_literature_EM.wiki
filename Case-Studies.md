@@ -9,9 +9,16 @@ ___
 ## Drones used in Search and Rescue  
  <https://europa.eu/capacity4dev/innov-aid/blog/case-study-no11-simulation-%E2%80%93-drones-search-and-rescue-emergency-response>  
 ### Summary  
-
+Article relating to a 3-day simulation testing the use of drones in an emergency response.
+* Drones have the potential to become part of the emergency response toolkit for very Specific tasks.
+* Concept was to test the use of drones to enhance situational awareness in emergency response.
+* only a few countries have institutionalised  the use of drones in emergency response (Specific parts of the USA and UK)
+*Significant challenges relating to technological limitations associated with the use of drones
+* while the limitations are noteworthy when the maps were available, ground teams frequently preferred them to satellite base maps.
+* Thermal imaging can be difficult to read,  requires "trained Eyes".
+* Live Feeds to a command centre are cost prohibitive (8400 Euro) but the technology is certainly available if deemed a requirement.
 ___
-## Drones in in Disaster Management  
+## Drones in Disaster Management  
 <http://geoawesomeness.com/drones-fly-rescue/>  
 ### Summary  
 
