@@ -3,7 +3,7 @@ ___
 ## Drones Vanuatu  Cyclone Response  
 <https://drones.fsd.ch/en/case-study-no-10-monitoring-and-inspection-natural-disaster-i-acute-emergency-i-assessments/>  
 ### Summary  
-Article relating to the use of Drones after a cyclone in Vanuatu to collect baseline data.
+Use of Drones after a cyclone in Vanuatu to collect baseline data.
 * Logistical and communications challenges and a lack of clarity about specific data requirements and the lack of a standardised file format limited the success of the project
 * Drones mapped the areas quicker than any other available methods
 * Drones were chosen in preference to Helicopters due to costs of charter as well as producing high resolution rectified ortho mosaics  requires specific flight plans and attitudes that are typically not achievable with helicopters
