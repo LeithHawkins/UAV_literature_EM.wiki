@@ -8,3 +8,5 @@ Holding place for literature on Drones in Emergency Management
 * Multiple Case Studies Dissaster Managment <https://uav-development.github.io/case-studies.html>
 * Drones in EM <http://edmdigest.com/news/drones-emergency-management/>
 * Victorian Govt concept of Drones <https://www.emv.vic.gov.au/news/drones-key-to-gathering-intelligence-0>
+* Using drones to detect outbreaks <http://blogs.discovermagazine.com/drone360/2015/06/11/drones-could-help-prevent-future-disease-outbreaks/#.WcB3YcZx1WI>
+
