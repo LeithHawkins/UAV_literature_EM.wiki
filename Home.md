@@ -3,7 +3,7 @@
 Holding place for literature on Drones in Emergency Management
 
 
-#Case Studies
+# Case Studies
 * Drones Vanuatu  Cyclone Response<https://drones.fsd.ch/en/case-study-no-10-monitoring-and-inspection-natural-disaster-i-acute-emergency-i-assessments/> 
 * Drones used in Search and Rescue <https://europa.eu/capacity4dev/innov-aid/blog/case-study-no11-simulation-%E2%80%93-drones-search-and-rescue-emergency-response>
 * Drones in in Disaster Management <http://geoawesomeness.com/drones-fly-rescue/> 
