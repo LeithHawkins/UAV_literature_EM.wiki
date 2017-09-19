@@ -7,6 +7,9 @@ Article relating to the use of Drones after a cyclone in Vanuatu to collect base
 * Logistical and communications challenges and a lack of clarity about specific data requirements and the lack of a standardised file format limited the success of the project
 * Drones mapped the areas quicker than any other available methods
 * Drones were chosen in preference to Helicopters due to costs of charter as well as producing high resolution rectified ortho mosaics  requires specific flight plans and attitudes that are typically not achievable with helicopters
+* Rigorous flight planning was undertaken with multiple agencies
+* Used Extended Visual line of sight methodology - with all flight plans being combined into a single group to submit one flight manifest for flight approval
+* Digital Humanitarian Network processed imagery
 
 ___ 
 ## Drones used in Search and Rescue  
