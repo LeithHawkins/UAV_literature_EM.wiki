@@ -17,6 +17,10 @@ Article relating to a 3-day simulation testing the use of drones in an emergency
 * while the limitations are noteworthy when the maps were available, ground teams frequently preferred them to satellite base maps.
 * Thermal imaging can be difficult to read,  requires "trained Eyes".
 * Live Feeds to a command centre are cost prohibitive (8400 Euro) but the technology is certainly available if deemed a requirement.
+* Post-processing proved useful in  most cases over live feed
+* Important that the Drone Pilot understands emergency response structure and has a clearly defined role.
+* Live feed data useful for ground teams to identify dangerous scenarios without risking resource
+
 ___
 ## Drones in Disaster Management  
 <http://geoawesomeness.com/drones-fly-rescue/>  
