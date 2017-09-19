@@ -12,7 +12,8 @@ Use of Drones after a cyclone in Vanuatu to collect baseline data.
 * Digital Humanitarian Network processed imagery
 * Drones not used to full capacity due to logistical and communication challenges
 * Over efficient sampling led to higher image resolution than required - could hae flown higher and covered more group
-
+### Take Home Messages
+1. Communication is key 
 ___ 
 ## Drones used in Search and Rescue  
  <https://europa.eu/capacity4dev/innov-aid/blog/case-study-no11-simulation-%E2%80%93-drones-search-and-rescue-emergency-response>  
