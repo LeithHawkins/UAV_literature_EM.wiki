@@ -7,4 +7,4 @@ Holding place for literature on Drones in Emergency Management
 * Drones in in Disaster Management <http://geoawesomeness.com/drones-fly-rescue/> 
 * Multiple Case Studies Dissaster Managment <https://uav-development.github.io/case-studies.html>
 * Drones in EM <http://edmdigest.com/news/drones-emergency-management/>
-*Victorian Govt concept of Drones <https://www.emv.vic.gov.au/news/drones-key-to-gathering-intelligence-0>
+* Victorian Govt concept of Drones <https://www.emv.vic.gov.au/news/drones-key-to-gathering-intelligence-0>
