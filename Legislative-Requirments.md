@@ -1,1 +1,0 @@
-# Legislative requirements for Drones in NSW
