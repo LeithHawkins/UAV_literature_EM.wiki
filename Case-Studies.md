@@ -10,6 +10,8 @@ Article relating to the use of Drones after a cyclone in Vanuatu to collect base
 * Rigorous flight planning was undertaken with multiple agencies
 * Used Extended Visual line of sight methodology - with all flight plans being combined into a single group to submit one flight manifest for flight approval
 * Digital Humanitarian Network processed imagery
+* Drones not used to full capacity due to logistical and communication challenges
+* Over efficient sampling led to higher image resolution than required - could hae flown higher and covered more group
 
 ___ 
 ## Drones used in Search and Rescue  
