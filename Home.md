@@ -1,6 +1,5 @@
 # Welcome to the UAV_Literature_EM wiki!
-
-Holding place for literature on Drones in Emergency Management
+Small Scale review of Drones (UAV) in Disaster and Emergency Managment (EM) context. 
 
 
 # Case Studies
