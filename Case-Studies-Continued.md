@@ -22,6 +22,16 @@ A case study relating to the use of drones to complete rapid damage assessment.
 1. Drones have the capacity to improve process for collection of data around damage assessment  this could also include baseline surveys of known risk areas
 2. Image acquisition is not quick but is an improvement on satellite or manned flight data acquisition 
 3. Can allow for high-resolution data to be captured at maximum extent of response
+
+___
+## Using drones medical payload delivery   
+<https://europa.eu/capacity4dev/innov-aid/document/case-study-no-2-delivery-using-drones-medical-payload-delivery-papua-new-guinea>  
+### Summary
+Brief summary of a trial to deliver medical supplies through Papua New Guinea
+* Project only considered a trial no full cost analysis was completed
+* key importance of local knowledge and skills instrumental of operating drone effectively
+* Range of the drone is an important consideration 
+* A fixed wing payload drone is possibly better for long distance flying
 ___
 # Other readings not considered in the Case Studies
 ## Multiple Case Studies Disaster Managment  
