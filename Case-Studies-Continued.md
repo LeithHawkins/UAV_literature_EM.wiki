@@ -1,6 +1,5 @@
 # Case Studies Continued
 
-
 ## Drones in EM
 <http://edmdigest.com/news/drones-emergency-management/>
 ### Summary
@@ -13,7 +12,9 @@ Drones are an evolving technoogy space that can offer significant gains to the E
 * Using drones to transport traps to and from specific sites autonomously
 * Developing an autonomous monitoring network
 ### Take Home Messages
-1.
+1. Payload capacity with drones  may improve ability to transport during an emergency
+2. Drone technology is an eveolving space,  what is current initially may not remain current between events, ongoing investment is required to ensure technological adavantage is maintained
+
 ___
 ## Using drones for Rapid Assessment of Damage
 <https://drones.fsd.ch/en/case-study-no-6-mapping-rapid-damage-assessments-of-tabarre-and-surrounding-communities-in-haiti-following-hurricane-sandy/>
@@ -28,7 +29,6 @@ A case study relating to the use of drones to complete rapid damage assessment.
 1. Drones have the capacity to improve process for collection of data around damage assessment  this could also include baseline surveys of known risk areas
 2. Image acquisition is not quick but is an improvement on satellite or manned flight data acquisition
 3. Can allow for high-resolution data to be captured at maximum extent of response
-
 ___
 ## Using drones medical payload delivery
 <https://europa.eu/capacity4dev/innov-aid/document/case-study-no-2-delivery-using-drones-medical-payload-delivery-papua-new-guinea>
