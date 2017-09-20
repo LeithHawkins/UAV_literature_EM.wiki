@@ -54,9 +54,4 @@ ___
 1. Drones leverage agility and time constraints in responses if managed well
 2. Software development and platforms (analytics) are critical for improving response outcomes, it's not all about the flying hardware
 3. Professional standards are critical to ensuring safety of first responders and manned aircraft that drones are flying with
-___
-# Other readings not considered in the Case Studies
-## Multiple Case Studies Disaster Managment
-<https://uav-development.github.io/case-studies.html>
-## Victorian Govt concept of Drones
-<https://www.emv.vic.gov.au/news/drones-key-to-gathering-intelligence-0>
+
