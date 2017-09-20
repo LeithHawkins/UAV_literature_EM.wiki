@@ -39,7 +39,15 @@ ___
 ## Drones in Disaster Management  
 <http://geoawesomeness.com/drones-fly-rescue/>  
 ### Summary  
-
+* Drones are designed to be agile, fast
+* Drones empower response teams without the costs associated with manned flights
+* Because the majority are autonomously flown, drones can access har to reach area and perform data gathering tasks that otherwise unsafe or impossible for humans
+* Time is a critical commodity to responses, drones can address some of the issues surrounding data collection with time
+* First responder safety can be improved by utilising drones to remove staff from dangerous situations
+* Sensor choice is important ,  and quality sensors are required to produce strong results
+* Various sensors aid in collection of data instead of just a single sensors
+* Commercial drones should not be considered in the class as hobby drones - Skilled perators are required to maintain professional standards and  not interrupt manned air operation 
+*   
 ___
 ## Multiple Case Studies Disaster Managment  
 <https://uav-development.github.io/case-studies.html>  
@@ -48,7 +56,7 @@ ___
 ___
 ## Drones in EM  
 <http://edmdigest.com/news/drones-emergency-management/>  
-###Summary   
+### Summary   
 
 ___
 ## Victorian Govt concept of Drones  
