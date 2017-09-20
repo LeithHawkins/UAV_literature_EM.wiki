@@ -31,7 +31,10 @@ Brief summary of a trial to deliver medical supplies through Papua New Guinea
 * Project only considered a trial no full cost analysis was completed
 * key importance of local knowledge and skills instrumental of operating drone effectively
 * Range of the drone is an important consideration 
-* A fixed wing payload drone is possibly better for long distance flying
+* A fixed-wing payload drone is possibly better for long distance flying
+### Take Home Messages
+1. Payload delivery during a response is a possibility, however, needs planning and forethought
+2. Extended line of sight flying is a complicated (Still requires further process form Civil Avaition Safety Authority and further rating for pilots) 
 ___
 # Other readings not considered in the Case Studies
 ## Multiple Case Studies Disaster Managment  
