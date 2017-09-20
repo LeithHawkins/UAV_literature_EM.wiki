@@ -68,13 +68,7 @@ ___
 ### Summary
 ___
 # Other readings not considered in the Case Studies
-___
 ## Multiple Case Studies Disaster Managment  
-<https://uav-development.github.io/case-studies.html>  
-### Summary  
-___
+<https://uav-development.github.io/case-studies.html>    
 ## Victorian Govt concept of Drones  
 <https://www.emv.vic.gov.au/news/drones-key-to-gathering-intelligence-0>  
-### Summary  
-
-___
