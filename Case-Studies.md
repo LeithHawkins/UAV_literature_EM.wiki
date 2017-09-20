@@ -67,7 +67,7 @@ ___
 <https://drones.fsd.ch/en/case-study-no-6-mapping-rapid-damage-assessments-of-tabarre-and-surrounding-communities-in-haiti-following-hurricane-sandy/>  
 ### Summary
 ___
-## Other Readings not considered in the Case Studies
+# Other readings not considered in the Case Studies
 ___
 ## Multiple Case Studies Disaster Managment  
 <https://uav-development.github.io/case-studies.html>  
