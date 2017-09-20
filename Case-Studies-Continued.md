@@ -1,10 +1,7 @@
-## Drones in EM
-<http://edmdigest.com/news/drones-emergency-management/>
-### Summary
 ## Using drones to detect outbreaks
 <http://blogs.discovermagazine.com/drone360/2015/06/11/drones-could-help-prevent-future-disease-outbreaks/#.WcB3YcZx1WI>
 ### Summary
-Drones are an evolving technoogy space that can offer significant gains to the Emeregency Managment field case study reviews a project looking to detect outbreaks with drones
+Drones are an evolving technology space that can offer significant gains to the Emeregency Managment field case study reviews a project looking to detect outbreaks with drones
 *Development of an autonomous capture and monitoring program for Mosquito borne disease
 * Combines drones data analysis and science to detect infectious diseases
 * Using drones to transport traps to and from specific sites autonomously
