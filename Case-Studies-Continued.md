@@ -11,7 +11,7 @@
 ___
 ## Using drones for Rapid Assessment of Damage  
 <https://drones.fsd.ch/en/case-study-no-6-mapping-rapid-damage-assessments-of-tabarre-and-surrounding-communities-in-haiti-following-hurricane-sandy/>  
-### Summary
+## Summary
 A case study relating to the use of drones to complete rapid damage assessment.
 * Allowed for a swifter and more targeted response that enabled swift compensation arrangements to be made
 * Allowed drones to be deployed at maximum flood extent, unable to be done with satellites and difficult to do with manned aircraft
