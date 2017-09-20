@@ -15,7 +15,7 @@ Use of Drones after a cyclone in Vanuatu to collect baseline data.
 ### Take Home Messages
 1. Communication is key 
 ___ 
-## Drones used in Search and Rescue  
+## Drones used in Search and Rescue simulation  
  <https://europa.eu/capacity4dev/innov-aid/blog/case-study-no11-simulation-%E2%80%93-drones-search-and-rescue-emergency-response>  
 ### Summary  
 Article relating to a 3-day simulation testing the use of drones in an emergency response.
