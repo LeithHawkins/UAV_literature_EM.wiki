@@ -15,7 +15,7 @@ Use of Drones after a cyclone in Vanuatu to collect baseline data.
 ### Take Home Messages
 1. Communication and Data requirements is key to capturing robust data
 2. Drones offer efficiency over traditional methods for imagery capture
-3. Flight planning is key to improving processes
+3. Flight planning and Multi-Agency working together is key to ensure safe flying
 ___ 
 ## Drones used in Search and Rescue simulation  
  <https://europa.eu/capacity4dev/innov-aid/blog/case-study-no11-simulation-%E2%80%93-drones-search-and-rescue-emergency-response>  
