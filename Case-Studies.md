@@ -44,10 +44,16 @@ ___
 * Because the majority are autonomously flown, drones can access har to reach area and perform data gathering tasks that otherwise unsafe or impossible for humans
 * Time is a critical commodity to responses, drones can address some of the issues surrounding data collection with time
 * First responder safety can be improved by utilising drones to remove staff from dangerous situations
-* Sensor choice is important ,  and quality sensors are required to produce strong results
+* Sensor choice is important, and quality sensors are required to produce strong results
 * Various sensors aid in collection of data instead of just a single sensors
-* Commercial drones should not be considered in the class as hobby drones - Skilled perators are required to maintain professional standards and  not interrupt manned air operation 
-*   
+* Commercial drones should not be considered in the class as hobby drones - Skilled operators are required to maintain professional standards and  not interrupt manned air operation 
+* Advanced data analytics are the next frontier in leveraging drones for emergency response
+* Solution-focused algorithms  offers the ability to apply  them across industries from emergency response to agriculture and industry
+* The convergence and advencment of technologies , including Drones , will grant response teams with opportunity to save more time, money and lives
+### Take Home Messages
+1. Drones leverage agility and time constraints in responses if managed well
+2. Software development and platforms (analytics) are critical for improving response outcomes, its not all about the flying hardware
+3. Professional standards are critical to ensuring safety of first responders and manned aircraft that drones are flying with 
 ___
 ## Multiple Case Studies Disaster Managment  
 <https://uav-development.github.io/case-studies.html>  
