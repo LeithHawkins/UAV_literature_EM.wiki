@@ -1,5 +1,3 @@
-# Case Studies Continued
-
 ## Drones in EM
 <http://edmdigest.com/news/drones-emergency-management/>
 ### Summary
