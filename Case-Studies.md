@@ -63,9 +63,22 @@ ___
 ### Summary
 
 ___
-## Using drones for Rapid Assesments of Damage  
+## Using drones for Rapid Assessment of Damage  
 <https://drones.fsd.ch/en/case-study-no-6-mapping-rapid-damage-assessments-of-tabarre-and-surrounding-communities-in-haiti-following-hurricane-sandy/>  
 ### Summary
+A case study relating to the use of drones to complete rapid damage assessment.
+* Allowed for a swifter and more targeted response that enabled swift compensation arrangements to be made
+* Allowed drones to be deployed at maximum flood extent, unable to be done with satellites and difficult to do with manned aircraft
+* Image acquisition took time (Several Days) as opposed to just receiving from satellites after processing
+* Drones need to be available for flight immediately
+*Drone assessments occurred after initial fieldwork and after discussion with locals
+### Take Home Messages
+1. Drones have the capacity to improve process for collection of data around damage assessment  this could also include baseline surveys of known risk areas
+2. Image acquisition is not quick but is an improvement on satellite or manned flight data acquisition 
+
+
+
+
 ___
 # Other readings not considered in the Case Studies
 ## Multiple Case Studies Disaster Managment  
