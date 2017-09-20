@@ -1,8 +1,8 @@
-# Case Studies and Readings as part of the review 
+# Case Studies and Readings as part of the review
 ___
-## Drones Vanuatu  Cyclone Response  
-<https://drones.fsd.ch/en/case-study-no-10-monitoring-and-inspection-natural-disaster-i-acute-emergency-i-assessments/>  
-### Summary  
+## Drones Vanuatu  Cyclone Response
+<https://drones.fsd.ch/en/case-study-no-10-monitoring-and-inspection-natural-disaster-i-acute-emergency-i-assessments/>
+### Summary
 Use of Drones after a cyclone in Vanuatu to collect baseline data.
 * Logistical and communications challenges and a lack of clarity about specific data requirements and the lack of a standardised file format limited the success of the project
 * Drones mapped the areas quicker than any other available methods
@@ -16,10 +16,10 @@ Use of Drones after a cyclone in Vanuatu to collect baseline data.
 1. Communication and Data requirements is key to capturing robust data
 2. Drones offer efficiency over traditional methods for imagery capture
 3. Flight planning and Multi-Agency working together is key to ensure safe flying
-___ 
-## Drones used in Search and Rescue simulation  
- <https://europa.eu/capacity4dev/innov-aid/blog/case-study-no11-simulation-%E2%80%93-drones-search-and-rescue-emergency-response>  
-### Summary  
+___
+## Drones used in Search and Rescue simulation
+ <https://europa.eu/capacity4dev/innov-aid/blog/case-study-no11-simulation-%E2%80%93-drones-search-and-rescue-emergency-response>
+### Summary
 Article relating to a 3-day simulation testing the use of drones in an emergency response.
 * Drones have the potential to become part of the emergency response toolkit for very Specific tasks.
 * Concept was to test the use of drones to enhance situational awareness in emergency response.
@@ -36,9 +36,9 @@ Article relating to a 3-day simulation testing the use of drones in an emergency
 2. Post-processing most likely more effective than live feeds
 3. Need trained eyes to interpret Imagery
 ___
-## Drones in Disaster Management  
-<http://geoawesomeness.com/drones-fly-rescue/>  
-### Summary  
+## Drones in Disaster Management
+<http://geoawesomeness.com/drones-fly-rescue/>
+### Summary
 * Drones are designed to be agile, fast
 * Drones empower response teams without the costs associated with manned flights
 * Because the majority are autonomously flown, drones can access har to reach area and perform data gathering tasks that otherwise unsafe or impossible for humans
@@ -46,31 +46,17 @@ ___
 * First responder safety can be improved by utilising drones to remove staff from dangerous situations
 * Sensor choice is important, and quality sensors are required to produce strong results
 * Various sensors aid in collection of data instead of just a single sensors
-* Commercial drones should not be considered in the class as hobby drones - Skilled operators are required to maintain professional standards and  not interrupt manned air operation 
+* Commercial drones should not be considered in the class as hobby drones - Skilled operators are required to maintain professional standards and  not interrupt manned air operation
 * Advanced data analytics are the next frontier in leveraging drones for emergency response
 * Solution-focused algorithms  offers the ability to apply  them across industries from emergency response to agriculture and industry
 * The convergence and advancement of technologies including drones, will grant response teams with opportunity to save more time, money and lives
 ### Take Home Messages
 1. Drones leverage agility and time constraints in responses if managed well
 2. Software development and platforms (analytics) are critical for improving response outcomes, it's not all about the flying hardware
-3. Professional standards are critical to ensuring safety of first responders and manned aircraft that drones are flying with 
-___
-## Drones in EM  
-<http://edmdigest.com/news/drones-emergency-management/>  
-### Summary  
-## Using drones to detect outbreaks  
-<http://blogs.discovermagazine.com/drone360/2015/06/11/drones-could-help-prevent-future-disease-outbreaks/#.WcB3YcZx1WI>  
-### Summary
-
-___
-
-
-
-
-
+3. Professional standards are critical to ensuring safety of first responders and manned aircraft that drones are flying with
 ___
 # Other readings not considered in the Case Studies
-## Multiple Case Studies Disaster Managment  
-<https://uav-development.github.io/case-studies.html>    
-## Victorian Govt concept of Drones  
-<https://www.emv.vic.gov.au/news/drones-key-to-gathering-intelligence-0>  
+## Multiple Case Studies Disaster Managment
+<https://uav-development.github.io/case-studies.html>
+## Victorian Govt concept of Drones
+<https://www.emv.vic.gov.au/news/drones-key-to-gathering-intelligence-0>
