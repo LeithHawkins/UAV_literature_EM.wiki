@@ -32,7 +32,7 @@ Article relating to a 3-day simulation testing the use of drones in an emergency
 * Important that the Drone Pilot understands emergency response structure and has a clearly defined role.
 * Live feed data useful for ground teams to identify dangerous scenarios without risking resource
 ### Take Home Messages
-1. Importance that Drone Pilots understands response structures and roles within emergency management
+1. Importance that drone pilots understand response structures and roles within emergency management
 2. Post-processing most likely more effective than live feeds
 3. Need trained eyes to interpret Imagery
 ___
@@ -49,27 +49,15 @@ ___
 * Commercial drones should not be considered in the class as hobby drones - Skilled operators are required to maintain professional standards and  not interrupt manned air operation 
 * Advanced data analytics are the next frontier in leveraging drones for emergency response
 * Solution-focused algorithms  offers the ability to apply  them across industries from emergency response to agriculture and industry
-* The convergence and advencment of technologies , including Drones , will grant response teams with opportunity to save more time, money and lives
+* The convergence and advancement of technologies including drones, will grant response teams with opportunity to save more time, money and lives
 ### Take Home Messages
 1. Drones leverage agility and time constraints in responses if managed well
-2. Software development and platforms (analytics) are critical for improving response outcomes, its not all about the flying hardware
+2. Software development and platforms (analytics) are critical for improving response outcomes, it's not all about the flying hardware
 3. Professional standards are critical to ensuring safety of first responders and manned aircraft that drones are flying with 
-___
-## Multiple Case Studies Disaster Managment  
-<https://uav-development.github.io/case-studies.html>  
-### Summary  
-
 ___
 ## Drones in EM  
 <http://edmdigest.com/news/drones-emergency-management/>  
-### Summary   
-
-___
-## Victorian Govt concept of Drones  
-<https://www.emv.vic.gov.au/news/drones-key-to-gathering-intelligence-0>  
 ### Summary  
-
-___
 ## Using drones to detect outbreaks  
 <http://blogs.discovermagazine.com/drone360/2015/06/11/drones-could-help-prevent-future-disease-outbreaks/#.WcB3YcZx1WI>  
 ### Summary
@@ -78,3 +66,15 @@ ___
 ## Using drones for Rapid Assesments of Damage  
 <https://drones.fsd.ch/en/case-study-no-6-mapping-rapid-damage-assessments-of-tabarre-and-surrounding-communities-in-haiti-following-hurricane-sandy/>  
 ### Summary
+___
+## Other Readings not considered in the Case Studies
+___
+## Multiple Case Studies Disaster Managment  
+<https://uav-development.github.io/case-studies.html>  
+### Summary  
+___
+## Victorian Govt concept of Drones  
+<https://www.emv.vic.gov.au/news/drones-key-to-gathering-intelligence-0>  
+### Summary  
+
+___
