@@ -11,6 +11,7 @@ All take home messages condensed and consilidated into groups to allow easy grou
 3. Need trained eyes to interpret Imagery
 4. Can allow for high-resolution data to be captured at maximum extent of response
 5. Drones offer efficiency over traditional methods for imagery capture
+6. Image acquisition is not quick but is an improvement on satellite or manned flight data acquisition
 
 ## Safety and Risk
 1. Image acquisition is not quick but is an improvement on satellite or manned flight data acquisition
