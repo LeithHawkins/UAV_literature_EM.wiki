@@ -1,5 +1,11 @@
 # List of Terms used
 
-**UAV** Unmanned Airial Vehicle
+**UAV** Unmanned Aerial Vehicle
 
-**RPAS**
+**RPAS** Remotley Piloted Aircraft Systems
+
+**RPA** Remotley Piloted Aircraft
+
+**ReOC** Remote Operators Certificate
+
+**CASA** Civil Aviation Safety Authority
