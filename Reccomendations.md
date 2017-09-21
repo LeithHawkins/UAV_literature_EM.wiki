@@ -20,3 +20,5 @@ Whilst the ReOC is being filed there are a number of steps that can be undertake
     * Mobile Device with OZ Runways Loaded (2 * Copies)
 *
 
+## Emeregency Management (State Level)
+Considerable work needs to be done at a state level to ensue that drones can be flown safely within the regulations. At the time of writing it is understood that the Emergency Managment group are not currenlty affiliated with any ReOC and that they would currently be unable to fly missions as part of a response. a number of actions need to be undertaken to ensure flights can be undertaken as part of a response. This will also require the
